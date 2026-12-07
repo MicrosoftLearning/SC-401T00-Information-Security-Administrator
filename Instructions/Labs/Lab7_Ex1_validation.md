@@ -51,13 +51,13 @@ In this task, you'll verify that published sensitivity labels are available to u
 
     ![Screenshot showing the sensitivity label button in Word.](../Media/word_label.png)
 
-    > **Note: Label propagation delay**<br>It can take 24-48 hours for newly published sensitivity labels to be available for application. If the newly created sensitivity labels aren't available, you can use **Confidential** > **All Employees** for this exercise.
+    > **Note: Label propagation delay**<br>It can take 24-48 hours for newly published sensitivity labels and policy settings to become available. If the HR label or its justification setting isn't available yet, continue with Task 2 and return to this task after the policy has propagated.
 
-1. Change the sensitivity label to **Highly Confidential** or **Project - Falcon** to verify the business justification dialog appears.
+1. Use **Sensitivity** to remove the label and verify that the business justification dialog appears. The HR label publishing policy requires justification when removing a label or lowering its classification.
 
 1. Select **Cancel** to keep the sensitivity label.
 
-1. In the upper-left corner of the document, select the document name (**Important HR employee document**) and rename the file to `HR Document`. Press Enter to apply this name change.
+1. In the upper-left corner of the document, select the document name (**Important HR employee document**) and rename the file to **HR Document**. Press Enter to save the new name.
 
     ![Screenshot showing where to rename a file in Word on the web.](../Media/rename-web-word-file.png)
 
@@ -81,6 +81,7 @@ Next, you'll send sensitive employee information in an email to verify that your
 
     ```text
     Please help me with the start dates for the following employees:
+    Employee IDs:
     ABC123456
     DEF678901
     GHI234567
@@ -113,9 +114,11 @@ To test your retention configuration, you'll apply a retention label to a docume
 
    ![Screenshot showing where to select document details in SharePoint.](../Media/sharepoint-details.png)
 
-1. In the **Details** panel, update the following fields:
-   - **Sensitivity**: Internal / Employee data (HR)
-   - **Apply label**: Sensitive Financial Records
+1. In the **Details** pane, under **Sensitivity**, select **Internal** > **Financial Data** from the drop-down list.
+
+   > **Note: Financial Data label availability**<br>The **Internal/Financial Data** sensitivity label must be published to Joni Sherman as described in Lab 1, Exercise 3, Task 6. If it isn't available yet, allow the publishing policy to propagate, then return to this step.
+
+1. Under **Apply label**, select **Sensitive Financial Records**.
 
      ![Screenshot showing sensitivity label and retention label applied in SharePoint.](../Media/sharepoint-choose-labels.png)
 
