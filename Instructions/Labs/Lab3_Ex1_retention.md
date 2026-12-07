@@ -42,7 +42,7 @@ In this task, you'll create a retention label for sensitive financial data that 
 
 1. Navigate to **Solutions** > **Data Lifecycle Management** > **Retention labels**.
 
-1. On the **Labels** page, select **Create a label**.
+1. On the **Labels** page, select **+ Create a label**.
 
 1. On the **Name your retention label** page, enter:
 
@@ -107,7 +107,7 @@ You've published the retention label, making it available for users to apply in 
 
 ## Task 3 – Create an auto-apply retention label policy
 
-In this task, you'll configure a policy that automatically applies an existing retention label to content containing personal financial information.
+In this task, you'll configure and test a policy that will automatically apply an existing retention label to content containing personal financial information when the policy is turned on.
 
 1. In Microsoft Purview, navigate to **Solutions** > **Data Lifecycle Management** > **Policies** > **Label policies**.
 
@@ -149,7 +149,7 @@ In this task, you'll configure a policy that automatically applies an existing r
 
 1. On the **Review and finish** page, select **Submit**, then select **Done** on the **Your auto-labeling policy has been created** page.
 
-You've created an auto-apply policy that identifies personal financial data and applies an existing retention label automatically.
+You've created an auto-apply policy in test mode to identify personal financial data that would receive the retention label. The policy won't apply labels until it's turned on.
 
 ## Task 4 – Create a static retention policy
 
@@ -183,7 +183,7 @@ In this task, you'll create a static retention policy for Microsoft Teams conten
    - Select **Retain items for a specific period**.
    - Under **Retain items for a specific period**, select **Custom** from the dropdown list
    - Change the years field to `3`
-   - **Start the retention period based on**: When items were last modified
+   - **Start the retention period based on**: When items were created
    - **At the end of the retention period**: Delete items automatically
 
 1. Select **Next**.
