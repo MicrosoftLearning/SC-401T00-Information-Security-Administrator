@@ -29,6 +29,8 @@ In this task, you'll onboard a Windows 11 device so it's ready to be protected b
 
 1. Open Microsoft Edge, and navigate to **`https://purview.microsoft.com`** and log into the Microsoft Purview portal as **Joni Sherman**. Sign in as `JoniS@WWLxZZZZZZ.onmicrosoft.com` (where ZZZZZZ is your unique tenant prefix provided by your lab hosting provider). User account passwords are provided by your lab hosting provider.
 
+1. A message about the new Microsoft Purview portal will appear on the screen. Select **Get started** to access the new portal.
+
 1. Select **Settings** from the left sidebar.
 
 1. On the left sidebar, expand **Device onboarding**, then select **Onboarding**.
@@ -61,9 +63,11 @@ In this task, you'll onboard a Windows 11 device so it's ready to be protected b
 
 1. Restart Client 2 VM (SC-401-CL2).
 
-1. Log back into Client 1 VM (SC-401-CL1).
+1. Switch back to Client 1 VM (SC-401-CL1).
 
-1. The Microsoft Purview window should still be open at the **Devices** page. Refresh this page and verify the device has been successfully onboarded.
+1. In Microsoft Purview on Client 1, ensure you're signed in as **Joni Sherman**, then select **Settings** > **Device onboarding** > **Devices**. Refresh the page and verify that **SC-401-CL2** appears in the device list.
+
+   > **Note:** It may take a few minutes for the device to appear after onboarding. If it isn't listed yet, wait a few minutes, then refresh the page again.
 
 You've successfully onboarded the device and joined it to Microsoft Entra ID. It can now be protected by endpoint DLP policies.
 
@@ -112,6 +116,8 @@ In this task, you'll create a DLP policy that blocks the transfer of sensitive i
        - `U.S. Driver's License Number`
        - `Contoso Employee IDs`
 
+1. For **Contoso Employee IDs**, set the confidence level to **Medium confidence** to include the pattern configured in Lab 1.
+
 1. Under **Actions**, select **+ Add an action** > **Audit or restrict activities on devices**.
 
 1. In the new **Audit or restrict activities on devices** section:
@@ -136,7 +142,7 @@ In this task, you'll create a DLP policy that blocks the transfer of sensitive i
 
 1. Once the policy is created, select **Done** on the **New policy created** page.
 
-You've successfully created a DLP policy in simulation mode that blocks USB transfers of sensitive data. If the policy is not edited, it will automatically be turned on after 15 days.
+You've created a DLP policy configured to block USB transfers of sensitive data when enforced. It currently runs in simulation mode and doesn't block transfers. If the policy is not edited, it will automatically be turned on after 15 days.
 
 ## Task 3 – Configure endpoint DLP settings
 
