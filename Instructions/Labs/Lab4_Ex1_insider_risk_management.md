@@ -48,13 +48,13 @@ In this task, you'll assign Joni Sherman the Insider Risk Management role so she
 
 1. On the **Role groups for Microsoft Purview solutions** page, select **Insider Risk Management**.
 
-1. On the **Insider Risk Management** flyout panel, select the **Members** tab. Select **+ Add member**, then select **Choose users**.
+1. On the **Insider Risk Management** flyout panel, select the **Members** tab, then select **+ Add member** > **Choose users**.
 
 1. On the **Choose users** flyout panel, search for `Joni`, then select the checkbox for **Joni Sherman**.
 
 1. Select **Select** at the bottom of the panel.
 
-1. Back on the **Insider Risk Management** flyout panel, verify **Joni Sherman** appears as a member.
+1. Back on the **Members** tab of the **Insider Risk Management** flyout panel, verify **Joni Sherman** appears as a member.
 
 1. Select **Done**, then select **Confirm** to update the role group.
 
@@ -103,7 +103,7 @@ In this task, you'll create a policy from the Data leaks template to detect risk
 
 1. On the **Choose users, groups, & adaptive scopes** page, select **Next**.
 
-1. On the **Exclude users and groups (optional) (preview)** page, select **Next**.
+1. On the **Exclude users and groups (optional)** page, select **Next**.
 
 1. On the **Decide whether to prioritize content** page, select **I don't want to prioritize content right now**, then select **Next**.
 
@@ -133,7 +133,7 @@ In this task, you'll enable integration between Microsoft Defender for Endpoint 
 
 1. In Microsoft Edge, navigate to Microsoft Defender by going to **`https://security.microsoft.com`**.
 
-1. In the left navigation pane, select **System** > **Settings** > **Endpoints** > **Optional features**.
+1. In the left navigation pane, select **Setup & configuration** > **Settings** > **Endpoints** > **Optional features**.
 
 1. Scroll down and select the toggle to **On** to **Share endpoint alerts with Microsoft Compliance Center**.
 
