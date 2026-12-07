@@ -60,7 +60,7 @@ In this task, you'll use the Microsoft Purview Audit solution to search for rece
 
 1. Select **Search**.
 
-1. It may take several minutes for the search to complete. While Audit processes your search, refresh the page to check the **Job status**, **Progress (%)**, and **Search time**.
+1. It may take several minutes for the search to complete. While Audit processes your search, select the **Refresh** button above the search list to check the **Job status**, **Progress (%)**, and **Search time**, rather than refreshing the entire browser page.
 
 1. Once complete, select **DLP Policy Activity** to view the results.
 
