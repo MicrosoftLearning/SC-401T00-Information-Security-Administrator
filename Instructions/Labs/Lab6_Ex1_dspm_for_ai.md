@@ -75,7 +75,7 @@ You've used DSPM to convert a recommended remediation into a policy owned and ma
 
 Contoso is preparing for broader Copilot and AI adoption, and wants to find content that may be accessible beyond the intended audience before those experiences expand. In this task, you create an assessment for unlabeled SharePoint content to identify the most likely oversharing risks.
 
-1. In **DSPM**, select **Discover** > **Data risk assessments**.
+1. In Microsoft Purview, navigate to **Solutions** > **DSPM**, then select **Discover** > **Data risk assessments**.
 
 1. Select **+ Create custom assessment**.
 
@@ -88,16 +88,14 @@ Contoso is preparing for broader Copilot and AI adoption, and wants to find cont
 
 1. On the **Select scan level** page, leave **Source-level (always on)** selected, then select **Next**.
 
-1. On the **Add users** page, select **All**, then select **Next**.
+1. On the **Data sources** step, select **SharePoint** and **OneDrive**, then select **Next**.
 
-1. On the **Add data sources to assess** page, select **SharePoint** and **OneDrive**, then select **Next**.
-
-1. On the **Review and run the data assessment scan** page, review the assessment scope, then select **Save and run**.
+1. On the **Review and run the data assessment scan** page, confirm the scan level is **Source-level** and the data sources include **SharePoint** and **OneDrive**. The assessment scans for potential oversharing across all users. Select **Save and run**.
 
 1. On the confirmation page, select **Done**.
 
 1. Back on the **Data risk assessments** page, select **Unlabeled SharePoint Content Assessment** to review its status and scope.
 
-> **Note: Assessment scan processing time**<br>The assessment scan can take time to complete. Review the assessment results after processing finishes to identify files that need labeling, access review, or other remediation.
+> **Note: Assessment results**<br>Wait at least 48 hours for assessment results and confirm the status is **Completed** before reviewing them. Results don't update and expire after 30 days. To obtain updated results or view results after expiration, duplicate the assessment to run a new scan.
 
 You've created a DSPM data risk assessment that will identify potential oversharing risks in unlabeled SharePoint content. Use the results with the DSPM posture and objectives pages to prioritize appropriate labeling, DLP, and access-remediation actions.
