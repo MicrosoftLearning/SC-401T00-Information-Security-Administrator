@@ -45,11 +45,11 @@ In this task, you'll assign eDiscovery permissions to Joni Sherman so she can pe
 
 1. On the **eDiscovery Manager** flyout panel, select the **Members** tab. Select **+ Add Managers**, then select **Choose users**.
 
-1. On the **Choose users** flyout page, search for `Joni`, then select the checkbox for **Joni Sherman**. Select **Select** at the bottom of the panel.
+1. On the **Choose users** flyout panel, search for `Joni`, select the checkbox for **Joni Sherman**, then select **Select** at the bottom of the panel.
 
-1. Back on the **eDiscovery Manager** flyout panel, verify **Joni Sherman** appears under **eDiscovery Manager**, then select **Done**. 
+1. Back on the **eDiscovery Manager** flyout panel, select **Done**. When prompted to update the role group, select **Confirm**.
 
-1. Select **Confirm** to update the role group.
+1. On the **Members** tab of the **eDiscovery Manager** flyout panel, verify **Joni Sherman** appears under **eDiscovery Manager**, then close the flyout. If the flyout has closed, select **eDiscovery Manager** from the role groups list to reopen it.
 
 1. Close the InPrivate window.
 
@@ -86,9 +86,14 @@ You've assigned eDiscovery permissions to Joni Sherman, enabling her to search f
 
 1. In the **Choose search results** flyout, under **Statistics**, select the checkboxes for **Include categories** and **Include query keywords report**, then select **Run query**.
 
-1. Review the results of the search by:
+1. Wait for the search to complete, then review the **Statistics** tab to view a summary of search metrics.
 
-   - Select the **Statistics** tab to view a summary of search metrics.
-   - Select the **Sample** tab to preview matched content.
+1. Select **Run query** again. In the **Choose search results** flyout, select **Sample**.
+
+1. Set the number of sample items per location to **10** and the number of locations to **10**, then select **Run query**.
+
+1. Wait for sample generation to complete, then select the **Sample** tab and open a matched item to preview its content.
+
+   > **Note: No matching content**<br>If the search returns no matches, verify the selected data sources and keywords before generating samples. An empty result doesn't provide content to preview.
 
 You've performed a keyword-based content search to help identify whether sensitive financial data was shared inappropriately. These results support security investigations and help guide risk response.
