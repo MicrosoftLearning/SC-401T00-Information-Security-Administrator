@@ -50,9 +50,9 @@ With sensitivity label support enabled, you'll confirm that the tenant uses the 
 
 1. You should still be logged into Client 1 VM (SC-401-CL1) as the **SC-401-CL1\admin** account and logged into Microsoft Purview as Joni Sherman.
 
-1. In the left navigation, select **Information Protection** > **Sensitivity labels**.
+1. In the left navigation, select **Solutions** > **Information Protection** > **Sensitivity labels**.
 
-1. On the **Sensitivity labels** page, review the information box for **Migrate to the modern label scheme**, then select **Get started**.
+1. On the **Sensitivity labels** page, if the tenant already uses the modern label scheme, continue to **Task 3**. Otherwise, review the information box for **Migrate to the modern label scheme**, then select **Get started**.
 
 1. In the **Migrate to the modern label scheme** flyout, review the summary to understand how existing labels and policies will be affected.
 
@@ -105,7 +105,7 @@ Now that you've created a label group, you'll add a child label for HR-related c
 
    - **Name**: `Employee data (HR)`
    - **Display name**: `Employee data (HR)`
-   - **Description for users**: `This HR label is the default label for all specified documents in the HR Department.`
+   - **Description for users**: `Apply this label to documents containing HR employee data.`
    - **Description for admins**: `This label is created in consultation with Ms. Jones (Head of the HR department). Contact her if you need to change the label settings.`
 
 1. Select **Next**.
@@ -172,7 +172,7 @@ Next, you'll publish the HR label from the Internal label group so users in the 
 
 1. On the **Publish to users and groups** page, select **Next**.
 
-1. On the **Policy settings** page, select **Next**.
+1. On the **Policy settings** page, select the checkbox for **Users must provide a justification to remove a label or lower its classification**, then select **Next**.
 
 1. On the **Default settings for documents**, select **Next**.
 
@@ -267,7 +267,7 @@ You'll now create a child label for financial data and configure it to apply aut
 
 1. On the **Define rules for content in all locations** page, expand the rules for **Financial Data rule** to ensure the expected rules are defined, then select **Next**.
 
-1. On the **Additional settings for email** page, select **Next**.
+1. On the **Additional label settings** page, select **Next**.
 
 1. On the **Decide if you want to test out the policy now or later** page, select **Run policy in simulation mode**, and select the checkbox for **Automatically turn on policy if not modified after 7 days in simulation.**
 
@@ -277,7 +277,19 @@ You'll now create a child label for financial data and configure it to apply aut
 
 1. On the **Your auto-labeling policy was created** page, select **Done**.
 
-You've created a child label for financial data and configured an auto-labeling policy that detects and labels content containing financial information.
+1. Navigate to **Solutions** > **Information Protection** > **Sensitivity labels**.
+
+1. Repeat the label-publishing steps from **Task 5** with these values to make the financial label available for manual application in the validation lab:
+
+   - **Label to publish**: `Internal/Financial Data`
+   - **Policy name**: `Internal financial data`
+   - **Policy description**: `Makes the Financial Data label available for manual application.`
+
+   On the **Publish to users and groups** page, ensure **Joni Sherman** is included in the policy scope.
+
+   > **Note: Label propagation delay**<br>Allow up to 24-48 hours for the published label and policy settings to become available in users' apps.
+
+You've created and published a child label for financial data and configured an auto-labeling policy in simulation mode. The policy tests which content would be labeled and will turn on automatically after seven days if unchanged.
 
 ## Task 7 – Create and publish a DKE label for confidential content
 
@@ -302,9 +314,11 @@ Next, you'll create a child label in the Internal group that uses Double Key Enc
 
 1. Select **Next**.
 
-1. On the **Define the scope for this label** page, select **Files** and **Emails**.
+1. On the **Define the scope for this label** page, select **Files & other data assets** and **Emails**.
 
    > **Note: DKE scope limitation**<br>Double Key Encryption doesn't support Meetings. Select only Files and Emails for DKE labels.
+
+1. Select **Next**.
 
 1. On the **Choose protection settings for the types of items you selected** page, select **Control access**, then select **Next**.
 
