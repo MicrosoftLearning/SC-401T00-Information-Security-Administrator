@@ -12,7 +12,7 @@ lab:
 
 # Lab 4 - Exercise 2 - Implement Adaptive Protection
 
- > **Warning: Skip this exercise.**<br>Due to a temporary lab environment issue, Adaptive Protection is unavailable on lab tenants. Skip this exercise and continue with the next one. This does not impact any other exercises in the lab set.
+ > **Warning: Skip this exercise.**<br>Due to a temporary lab environment issue, the Adaptive Protection condition might not be available in the DLP rule editor on lab tenants. Without this condition, the DLP integration in Task 2 and its verification in Task 4 can't be completed. Skip this exercise and continue with the next one. This does not impact any other exercises in the lab set.
 
 You are Joni Sherman, the Information Security Administrator for Contoso Ltd. Your role involves protecting sensitive data and responding to insider risks. To enhance protection, you'll enable Microsoft Purview Adaptive Protection, which dynamically adjusts data loss prevention (DLP) enforcement based on insider risk levels.
 
@@ -53,7 +53,9 @@ Now that Adaptive Protection is linked to your insider risk policy, you'll updat
 
 1. In the DLP configuration, select **Next** until you reach the **Customize advanced DLP rules** page.
 
-1. Select the pencil icon next to the **Credit card information rule** to edit it.
+1. Select the pencil icon next to **Credit card information** to edit the rule.
+
+   > **Note: Required Adaptive Protection condition**<br>Microsoft documents this condition for Exchange, Teams, and Devices policies after Adaptive Protection is configured in Insider Risk Management. It might also be labeled **User's risk level for Adaptive Protection is**. If neither label appears in **Add condition**, cancel the rule and policy editors without saving changes, then skip the rest of this exercise. Don't change the blocking action without the required risk-level condition. Check the tenant's licensing, permissions, and configuration with your instructor or lab hosting provider. See [Adaptive Protection in data loss prevention](https://learn.microsoft.com/en-us/purview/dlp-adaptive-protection-learn).
 
 1. On the **Edit rule** page:
    - In the **Description** field, enter: `Block sharing of credit card data when user has an elevated insider risk level.`
@@ -64,7 +66,7 @@ Now that Adaptive Protection is linked to your insider risk policy, you'll updat
 
 1. Back on the **Customize advanced DLP rules** page, select **Next**.
 
-1. On the **Policy mode** page, keep the policy active, then select **Next**.
+1. On the **Policy mode** page, keep the policy in its existing mode, then select **Next**.
 
 1. On the **Review and finish** page, select **Submit**, then select **Done** once your policy is updated.
 
@@ -86,7 +88,7 @@ To add another layer of enforcement, you can use insider risk levels to restrict
 
 1. On the **New policy** page, name your policy: `Block all access for elevated risk`.
 
-1. Under **Assignments**, select **0 users or agents (Preview) selected**.
+1. Under **Assignments**, select **0 users and groups selected**.
 
 1. On the **Include** tab, select **All users**, then switch to the **Exclude** tab.
 
@@ -126,22 +128,23 @@ You've created a Conditional Access policy that blocks access for elevated-risk 
 
 ## Task 4 – Enable Adaptive Protection
 
-In this final task, you'll turn on Adaptive Protection so the system can start applying dynamic enforcement based on insider risk.
+In this final task, you'll turn on Adaptive Protection and verify its policy integrations. Complete this task only if you successfully added and saved the Adaptive Protection condition in Task 2.
 
-1. Return to the Microsoft Edge window where you're signed in as Joni Sherman. Refresh the tab to ensure the Conditional Access policy appears in Adaptive Protection.
+1. Return to the Microsoft Edge window where you're signed in as Joni Sherman.
 
 1. Navigate to **Solutions** > **Insider Risk Management** > **Users** > **Adaptive Protection**.
 
-1. Confirm your configurations:
-
-   - On the **Insider risk levels** tab, the **Data leaks policy** is selected.
-
-   - On the **Conditional Access** tab, the **Block all access for elevated risk** policy is visible.
-
-   - On the **Data Loss Prevention** tab, the **DLP - Credit Card Protection policy** is listed.
+1. On the **Insider risk levels** tab, confirm that **Data leaks policy** is selected.
 
 1. Select the **Adaptive Protection settings** tab.
 
 1. Toggle **Adaptive Protection** to **On**, then select **Save**.
 
-You've successfully enabled Adaptive Protection. Enforcement actions will now adjust automatically based on a user's insider risk level.
+1. Refresh the policy lists and verify your integrations:
+
+   - On the **Conditional Access** tab, the **Block all access for elevated risk** policy is visible.
+   - On the **Data Loss Prevention** tab, the **DLP - Credit Card Protection** policy is listed.
+
+   > **Note: Empty DLP policy list**<br>This list shows policies that include the Adaptive Protection risk-level condition, not all DLP policies. If Task 2 couldn't be completed, **0 items** or **No data available** doesn't mean the original DLP policy is missing. Verify the policy and its saved condition under **Solutions** > **Data Loss Prevention** > **Policies**. If the integration still can't be verified after enablement and refreshing, report the issue to your instructor or lab hosting provider; don't mark this verification as complete.
+
+You've enabled Adaptive Protection and verified its policy integrations. DLP enforcement depends on the policy's mode, and the Conditional Access policy remains in report-only mode.
