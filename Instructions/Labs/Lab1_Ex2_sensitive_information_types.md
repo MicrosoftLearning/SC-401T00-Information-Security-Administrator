@@ -359,7 +359,7 @@ Several violations of personal information leakage happened when users sent out 
 
 1. On the **Add a keyword dictionary** page, enter:
 
-   - **ID**: `Diseases Dictionary`
+   - **Name**: `Diseases Dictionary`
    - **Keywords**:
 
     ```text
@@ -376,7 +376,7 @@ Several violations of personal information leakage happened when users sent out 
 
 1. On the **Add a keyword list** page enter:
 
-   - **Name**: `Absence reason terms`
+   - **ID**: `Absence reason terms`
    - **Case insensitive**:
 
     ``` text
