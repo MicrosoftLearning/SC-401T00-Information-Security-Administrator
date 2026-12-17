@@ -359,7 +359,7 @@ Several violations of personal information leakage happened when users sent out 
 
 1. On the **Add a keyword dictionary** page, enter:
 
-   - **ID**: `Diseases Dictionary`
+   - **Name**: `Diseases Dictionary`
    - **Keywords**:
 
     ```text
