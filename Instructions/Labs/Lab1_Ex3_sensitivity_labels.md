@@ -281,13 +281,12 @@ You'll now create a child label for financial data and configure it to apply aut
 
 1. Repeat the label-publishing steps from **Task 5** with these values to make the financial label available for manual application in the validation lab:
 
-   - **Label to publish**: `Internal/Financial Data`
-   - **Policy name**: `Internal financial data`
-   - **Policy description**: `Makes the Financial Data label available for manual application.`
+   - In **Step 6**, select **`Internal/Financial Data`** instead of **Internal/Employee data (HR)**.
+   - In **Step 15**, enter the following values:
+     - **Name**: `Internal financial data`
+     - **Description**: `Makes the Financial Data label available for manual application.`
 
-   On the **Publish to users and groups** page, ensure **Joni Sherman** is included in the policy scope.
-
-   > **Note: Label propagation delay**<br>Allow up to 24-48 hours for the published label and policy settings to become available in users' apps.
+    >**Note:** Allow up to 24–48 hours for the published label and policy settings to become available in users' apps.
 
 You've created and published a child label for financial data and configured an auto-labeling policy in simulation mode. The policy tests which content would be labeled and will turn on automatically after seven days if unchanged.
 
