@@ -110,7 +110,7 @@ Now that you've created a label group, you'll add a child label for HR-related c
 
 1. Select **Next**.
 
-1. On the **Define the scope for this label** page, select **Files**, **Emails**, and **Meetings**.
+1. On the **Define the scope for this label** page, select **Files & other data assets**, **Emails**, and **Meetings**.
 
 1. Select **Next**.
 
