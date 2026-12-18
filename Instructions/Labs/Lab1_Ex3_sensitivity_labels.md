@@ -219,7 +219,7 @@ You'll now create a child label for financial data and configure it to apply aut
 
 1. Select **Next**.
 
-1. On the **Define the scope for this label** page, select **Files**, **Emails**, and **Meetings**.
+1. On the **Define the scope for this label** page, select **Files & other data assets**, **Emails**, and **Meetings**.
 
 1. Select **Next**.
 
