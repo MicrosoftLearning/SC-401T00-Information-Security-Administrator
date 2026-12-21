@@ -255,7 +255,7 @@ In this task, you'll use the adaptive scope you created to configure a retention
 
 1. On the **Choose adaptive policy scopes** flyout panel, select the checkbox for **Leadership and Ops Groups**, then select **Add** at the bottom of the panel.
 
-1. Back on the **Choose locations to apply the policy** enable:
+1. Back on the **Choose adaptive policy scopes and locations** page, under **Choose locations to apply the policy**, ensure that:
 
     - Microsoft 365 Group mailboxes & sites
     - Leave all other locations disabled.
