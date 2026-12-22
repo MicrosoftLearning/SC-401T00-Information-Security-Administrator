@@ -133,7 +133,7 @@ In this task, you'll enable integration between Microsoft Defender for Endpoint 
 
 1. In Microsoft Edge, navigate to Microsoft Defender by going to **`https://security.microsoft.com`**.
 
-1. In the left navigation pane, select **Setup & configuration** > **Settings** > **Endpoints** > **Optional features**.
+1. In the left navigation pane, select **Setup & configuration** > **Settings** > **Endpoints security** > **Optional features**.
 
 1. Scroll down and select the toggle to **On** to **Share endpoint alerts with Microsoft Compliance Center**.
 
@@ -210,7 +210,7 @@ In this task, you'll create an insider risk policy that uses the Defender for En
 
 1. Select **Next**.
 
-1. On the **Choose users, groups, & adaptive scopes** page, select **Add or edit priority user groups**.
+1. On the **Choose users, groups, & adaptive scopes** page, select **+ Add or edit priority user groups**.
 
 1. On the **Choose priority user groups** flyout, select the checkbox for the **Finance team** group, then select **Add**.
 
