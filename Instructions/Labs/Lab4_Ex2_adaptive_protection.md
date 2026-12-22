@@ -134,16 +134,17 @@ In this final task, you'll turn on Adaptive Protection and verify its policy int
 
 1. Navigate to **Solutions** > **Insider Risk Management** > **Users** > **Adaptive Protection**.
 
-1. On the **Insider risk levels** tab, confirm that **Data leaks policy** is selected.
+1. Confirm your configurations:
+
+   - On the **Insider risk levels** tab, the **Data leaks policy** is selected.
+
+   - On the **Conditional Access** tab, the **Block all access for elevated risk** policy is visible.
+
+   - On the **Data Loss Prevention** tab, the **DLP - Credit Card Protection policy** is listed.
 
 1. Select the **Adaptive Protection settings** tab.
 
 1. Toggle **Adaptive Protection** to **On**, then select **Save**.
-
-1. Refresh the policy lists and verify your integrations:
-
-   - On the **Conditional Access** tab, the **Block all access for elevated risk** policy is visible.
-   - On the **Data Loss Prevention** tab, the **DLP - Credit Card Protection** policy is listed.
 
    >**Note:** The Data Loss Prevention tab displays policies that include the Adaptive Protection risk-level condition, not all DLP policies. If the list displays **0 items** or **No data available**, navigate to **Solutions** > **Data Loss Prevention** > **Policies** and verify that the required condition was saved. If the integration still cannot be verified after enabling Adaptive Protection and refreshing the page, report the issue to your instructor or lab hosting provider.
 
