@@ -255,14 +255,14 @@ In this task, you'll use the adaptive scope you created to configure a retention
 
 1. On the **Choose adaptive policy scopes** flyout panel, select the checkbox for **Leadership and Ops Groups**, then select **Add** at the bottom of the panel.
 
-1. Back on the **Choose locations to apply the policy** enable:
+1. Back on the **Choose adaptive policy scopes and locations** page, under **Choose locations to apply the policy**, enable:
 
     - Microsoft 365 Group mailboxes & sites
     - Leave all other locations disabled.
 
 1. Select **Next**.
 
-1. On the **Decide if you want to retain content, delete it, or both** page, ensure these values are set for the retention configuration:
+1. On the **Decide if you want to retain, archive, or delete content** page, ensure these values are set for the retention configuration:
 
    - Select **Retain items for a specific period**.
    - Under **Retain items for a specific period**, select **5 years** from the dropdown list
